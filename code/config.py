@@ -1,0 +1,8 @@
+WIDTH = 900
+HEIGHT = 600
+TITLE = "Мой платформер"
+
+PLAYER_SPEED = 5
+JUMP_SPEED = 12
+GRAVITY = 0.6
+TILE_SIZE = 50
